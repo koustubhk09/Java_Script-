@@ -1,0 +1,205 @@
+//Sorting an Array
+<h1>JavaScript Arrays</h1>
+<h2>The sort() Method</h2>
+
+<p>The sort() method sorts an array alphabetically:</p>
+
+<p id="demo1"></p>
+<p id="demo2"></p>
+
+<script>
+const fruits = ["Banana", "Orange", "Apple", "Mango"];
+document.getElementById("demo1").innerHTML = fruits;
+
+fruits.sort();
+document.getElementById("demo2").innerHTML = fruits;
+</script>
+-----------------------------------------------------------------------------------------------
+
+//Reversing an Array
+<h1>JavaScript Arrays</h1>
+<h2>The reverse() Method</h2>
+<p>The reverse() method reverses the elements in an array:</p>
+
+<p id="1"></p>
+<p id="2"></p>
+
+<script>
+// Create and display an array:
+const Fruits = ["Banana", "Orange", "Apple", "Mango"];
+document.getElementById("1").innerHTML = Fruits;
+
+// Reverse the array:
+Fruits.reverse();
+
+document.getElementById("2").innerHTML = Fruits;
+</script>
+-----------------------------------------------------------------------------------------------
+
+//JavaScript Array toSorted() Method
+<h1>JavaScript Arrays</h1>
+<h2>The toSorted() Method</h2>
+
+<p id="Demo"></p>
+
+<script>
+const months = ["Jan", "Feb", "Mar", "Apr"];
+const sorted = months.toSorted();
+
+document.getElementById("Demo").innerHTML = sorted;
+</script>
+------------------------------------------------------------------------------------------------
+
+//JavaScript Array toReversed() Method
+<h1>JavaScript Arrays</h1>
+<h2>The toReversed() Method</h2>
+
+<p id="3"></p>
+
+<script>
+const Months = ["Jan", "Feb", "Mar", "Apr","May"];
+const reversed = Months.toReversed();
+
+document.getElementById("3").innerHTML = reversed;
+</script>
+-----------------------------------------------------------------------------------------------
+
+//Sorting Object Arrays
+<h1>JavaScript Arrays</h1>
+<h2>The sort() Method</h2>
+
+<p>Sort car objects on age:</p>
+
+<p id="4"></p>
+
+<script>
+const cars = [
+  {type:"Volvo", year:2016},
+  {type:"Saab", year:2001},
+  {type:"BMW", year:2010}
+];
+
+displayCars();
+
+cars.sort(function(a, b){return a.year - b.year});
+displayCars();
+
+function displayCars() {
+  document.getElementById("4").innerHTML =
+  cars[0].type + " " + cars[0].year + "<br>" +
+  cars[1].type + " " + cars[1].year + "<br>" +
+  cars[2].type + " " + cars[2].year;
+}
+</script>
+----------------------------------------------------------------------------------------------------
+
+//Numeric Sort
+<h1>JavaScript Arrays</h1>
+<h2>The sort() Method</h2>
+
+<p>Sort the array in ascending order:</p>
+
+<p id="5.1"></p>
+<p id="5.2"></p>
+
+<script>
+const points = [40, 100, 1, 5, 25, 10];
+document.getElementById("5.1").innerHTML = points;  
+
+points.sort(function(a, b){return a - b});
+document.getElementById("5.2").innerHTML = points;
+</script>
+--------------------------------------------------------------------------------------------------
+
+//Sorting an Array in Random Order
+<h1>JavaScript Arrays</h1>
+<h2>The sort() Method</h2>
+
+<p>Click the button (again and again) to sort the array in random order.</p>
+
+<button onclick="myFunction()">Try it</button>
+<p id="6"></p>
+
+<script>
+const POints = [40, 100, 1, 5, 25, 10];
+document.getElementById("6").innerHTML = POints;  
+
+function myFunction() {
+  POints.sort(function(){return 0.5 - Math.random()});
+  document.getElementById("6").innerHTML = POints;
+}
+</script>
+--------------------------------------------------------------------------------------------------
+
+//Using Math.min() on an Array
+<h1>JavaScript Array Sort</h1>
+
+<p>The lowest number is <span id="7"></span>.</p>
+
+<script>
+const point = [40, 100, 1, 5, 25, 10];
+document.getElementById("7").innerHTML = myArrayMin(point);
+
+function myArrayMin(arr) {
+  return Math.min.apply(null, arr);
+}
+</script>
+--------------------------------------------------------------------------------------------------
+
+//Using Math.max() on an Array
+<h1>JavaScript Array Sort</h1>
+
+<p>The highest number is <span id="8"></span>.</p>
+
+<script>
+const pointS = [40, 99, 1, 5, 25, 10];
+document.getElementById("8").innerHTML = myArrayMax(pointS);
+
+function myArrayMax(arr) {
+  return Math.max.apply(null, arr);
+}
+</script>
+---------------------------------------------------------------------------------------------------
+
+//JavaScript Array Minimum Method
+
+<h2>JavaScript Array Sort</h2>
+<p>The lowest number is <span id="9"></span>.</p>
+
+<script>
+const poinTS = [40, 100, 2, 5, 25, 10];
+document.getElementById("9").innerHTML = myArrayMin(poinTS);
+
+function myArrayMin(arr) {
+  let len = arr.length;
+  let min = Infinity;
+  while (len--) {
+    if (arr[len] < min) {
+      min = arr[len];
+    }
+  }
+  return min;
+}
+</script>
+--------------------------------------------------------------------------------------------------
+
+//JavaScript Array Maximum Method
+<h2>JavaScript Array Sort</h2>
+<p>The highest number is <span id="10"></span>.</p>
+
+<script>
+const POINTS = [40, 199, 1, 5, 25, 10];
+document.getElementById("10").innerHTML = myArrayMax(POINTS);
+
+function myArrayMax(arr) {
+  let len = arr.length;
+  let max = -Infinity;
+  while (len--) {
+    if (arr[len] > max) {
+      max = arr[len];
+    }
+  }
+  return max;
+}
+</script>
+--------------------------------------------------------------------------------------------------

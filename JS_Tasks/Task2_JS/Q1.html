@@ -1,0 +1,25 @@
+//Create an array of 10 numbers and find the largest number.
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Largest Number</title>
+</head>
+<body>
+  <h2>Find Largest Number in Array</h2>
+  <p id="largest"></p>
+
+  <script>
+    const numbers = [12, 45, 7, 89, 34, 67, 23, 100, 11, 56];
+    let largest = numbers[0];
+
+    for (let num of numbers) {
+      if (num > largest) {
+        largest = num;
+      }
+    }
+
+    document.getElementById("largest").innerHTML = "Largest Number: " + largest;
+  </script>
+</body>
+</html>

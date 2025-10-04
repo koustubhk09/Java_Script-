@@ -1,0 +1,253 @@
+//JavaScript Array length
+<h1>JavaScript Arrays</h1>
+<h2>The length Property</h2>
+
+<p>The length property returns the length of an array:</p>
+
+<p id="demo"></p>
+
+<script>
+const fruits = ["Banana", "Orange", "Apple", "Mango"];
+let size = fruits.length;
+document.getElementById("demo").innerHTML = size;
+</script>
+-------------------------------------------------------------------------------------------------
+
+//JavaScript Array toString()
+<h1>JavaScript Arrays</h1> 
+<h2>The toString() Method</h2>
+
+<p>The toString() method returns the elements of an array as a comma separated string:</p>
+
+<p id="Top"></p>
+
+<script>
+const fruit = ["Banana", "Orange", "Apple", "Mango"];
+
+let myList = fruit.toString();
+document.getElementById("Top").innerHTML = myList;
+</script>
+--------------------------------------------------------------------------------------------------
+
+//JavaScript Array at()
+<h1>JavaScript Arrays</h1>
+<h2>The at() Method</h2>
+
+<p>The at() method returns an indexed element from an array:</p>
+
+<p id="top"></p>
+
+<script>
+const Fru = ["Banana", "Orange", "Apple", "Mango"];
+let Fruit = Fru.at(2);
+
+document.getElementById("top").innerHTML = Fru;
+</script>
+---------------------------------------------------------------------------------------------------
+
+//JavaScript Array join()
+<h1>JavaScript Arrays</h1>
+<h2>The join() Method</h2>
+
+<p>The join() method joins array elements into a string.</p>
+<p>It this example we have used " * " as a separator between the elements:</p>
+
+<p id="Demo"></p>
+
+<script>
+const cars = ["Farari", "Volvo", "BMW"];
+document.getElementById("Demo").innerHTML = cars.join(" * ");
+</script>
+--------------------------------------------------------------------------------------------------
+
+//JavaScript Array pop()
+<h1>JavaScript Arrays</h1>
+<h2>The pop() Method</h2>
+
+<p>The pop() method removes the last element from an array.</p>
+
+<p id="Fruit1"></p>
+<p id="Fruit2"></p>
+
+<script>
+const Healthy = ["Banana", "Orange", "Apple", "Mango"];
+document.getElementById("Fruit1").innerHTML = Healthy;
+Healthy.pop();
+document.getElementById("Fruit2").innerHTML = Healthy;
+</script>
+--------------------------------------------------------------------------------------------------
+
+//JavaScript Array push()
+<h1>JavaScript Arrays</h1>
+<h2>The push() Method</h2>
+
+<p>The push() method appends a new element to an array:</p>
+
+<p id="Demo1"></p>
+<p id="Demo2"></p>
+
+<script>
+const FRuits = ["Banana", "Orange", "Apple", "Mango"];
+document.getElementById("Demo1").innerHTML = FRuits;
+FRuits.push("Kiwi");
+document.getElementById("Demo2").innerHTML = FRuits;
+</script>
+--------------------------------------------------------------------------------------------------
+
+//JavaScript Array shift()
+<h1>JavaScript Arrays</h1>
+<h2>The shift() Method</h2>
+
+<p>The shift() method removes the first element of an array (and "shifts" the other elements to the left):</p>
+
+<p id="Tasty"></p>
+<p id="Tasty"></p>
+
+<script>
+const Health = ["Banana", "Orange", "Apple", "Mango"];
+document.getElementById("Tasty").innerHTML = Health;
+Health.shift();
+document.getElementById("Tasty").innerHTML = Health;
+</script>
+---------------------------------------------------------------------------------------------------
+
+//JavaScript Array unshift()
+<h1>JavaScript Arrays</h1> 
+<h2>The unshift() Method</h2>
+
+<p>The unshift() method adds new elements to the beginning of an array:</p>
+
+<p id="Tasty1"></p>
+<p id="Tasty2"></p>
+
+<script>
+const Health1 = ["Banana", "Orange", "Apple", "Mango"];
+document.getElementById("Tasty1").innerHTML = Health1;
+
+Health1.unshift("Lemon");  // adds Lemon at the beginning
+
+document.getElementById("Tasty2").innerHTML = Health1;
+</script>
+-------------------------------------------------------------------------------------------------
+
+//JavaScript Array delete()
+<h1>JavaScript Arrays</h1>
+<h2>The delete Method</h2>
+
+<p>Deleting elements leaves undefined holes in an array:</p>
+
+<p id="DEmo1"></p>
+<p id="DEmo2"></p>
+
+<script>
+const FRUits = ["Banana", "Orange", "Apple", "Mango"];
+
+document.getElementById("DEmo1").innerHTML =
+"The first fruit is: " + FRUits[0];
+
+delete FRUits[0];
+
+document.getElementById("DEmo2").innerHTML =
+"The first fruit is: " + FRUits[0];
+</script>
+-----------------------------------------------------------------------------------------------
+
+//JavaScript Array concat()
+<h1>JavaScript Arrays</h1>
+<h2>The concat() Method</h2>
+
+<p>The concat() method merges (concatenates) arrays:</p>
+
+<p id="1"></p>
+
+<script>
+const myGirls = ["Cecilie", "Lone"];
+const myBoys = ["Emil", "Tobias", "Linus"];
+const myChildren = myGirls.concat(myBoys);
+
+document.getElementById("1").innerHTML = myChildren;
+</script>
+-------------------------------------------------------------------------------------------------
+
+//Array copyWithin()
+<h1>JavaScript Arrays</h1>
+<h2>The copyWithin() Method</h2>
+<p>copyWithin() copies array elements to another position in an array, overwriting existing values:</p>
+<p>Copy to index 2, all elements from index 0:</p>
+
+<p id="2"></p>
+
+<script>
+const fruiT = ["Banana", "Orange", "Apple", "Mango"];
+document.getElementById("2").innerHTML = fruiT.copyWithin(2,0);
+</script>
+--------------------------------------------------------------------------------------------------
+
+//JavaScript Array flat()
+<h1>JavaScript Arrays</h1>
+<h2>The flat() Method</h2>
+
+<p id="3"></p>
+
+<script>
+const myArr = [[1,2],[3,4],[5,6]];
+
+const newArr = myArr.flat();
+document.getElementById("3").innerHTML = newArr;
+</script>
+---------------------------------------------------------------------------------------------------
+
+//JavaScript Array slice()
+<h1>JavaScript Arrays</h1>
+<h2>The slice() Method</h2>
+<p>Slice out a part of an array starting from array element 1 ("Orange"):</p>
+
+<p id="4"></p>
+
+<script>
+const fruitS = ["Banana", "Orange", "Lemon", "Apple", "Mango"];
+const citruS = fruitS.slice(1);
+document.getElementById("4").innerHTML = fruitS + "<br><br>" + citruS;
+</script>
+--------------------------------------------------------------------------------------------------
+
+//JavaScript Array splice()
+<h1>JavaScript Arrays</h1>
+<h2>The splice() Method</h2>
+
+<p>The splice() method adds new elements to an array:</p>
+
+<p id="5.1"></p>
+<p id="5.2"></p>
+
+<script>
+const fruIts = ["Banana", "Orange", "Apple", "Mango"];
+document.getElementById("5.1").innerHTML = fruIts;
+
+fruIts.splice(2, 0, "Lemon", "Kiwi");
+document.getElementById("5.2").innerHTML = fruIts;
+</script>
+--------------------------------------------------------------------------------------------------
+
+//JavaScript Array toSpliced()
+<h1>JavaScript Arrays</h1>
+<h2>The toSpliced() Method</h2>
+
+<p id="6"></p>
+
+<script>
+const months = ["Jan", "Feb", "Mar", "Apr"];
+const spliced = months.toSpliced(0, 1);
+
+document.getElementById("6").innerHTML = spliced;
+</script>
+---------------------------------------------------------------------------------------------------
+
+
+
+
+
+
+
+
+

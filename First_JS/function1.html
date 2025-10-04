@@ -1,0 +1,214 @@
+// Function Declaration → A function defined with the "function" keyword and a name; 
+it can be called anywhere in its scope.
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    // Regular function or function declaration it is hoisted
+         function add(a, b) {
+         return a + b;
+       }
+       console.log(add(20, 5));//
+    
+    </script>
+</body>
+</html>
+-------------------------------------------------------------------------------------------------
+//EXample
+1. //A function that calculates a square
+<script>
+  function square(num) {
+    return num * num;
+  }
+
+  console.log("Square is:", square(6));
+</script>
+
+2. //A function that finds the maximum of two numbers.
+
+  <script>
+    // Function Declaration
+    function findMax(x, y) {
+      if (x > y) {
+        return x;
+      } else {
+        return y;
+      }
+    }
+    console.log("Max is:", findMax(8, 12)); // Output: 12
+  </script>
+---------------------------------------------------------------------------------------------------
+// Hoisting → JavaScript moves function and variable declarations to the top of their scope before running the code, 
+// so functions can be called before they appear in the code.
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+//    hoisting
+         console.log(subtract(10, 5)); // 5
+         function subtract(a, b) {
+         return a - b;
+        }
+    </script>
+</body>
+</html>
+--------------------------------------------------------------------------------------------------
+
+EXample
+1. //Prints a simple greeting message.
+<script>
+  function greet(name) {
+    return "Hello, " + name + "!";
+  }
+  console.log(greet("Koustubh")); // Output: Hello, Koustubh!
+</script>
+
+
+2. //Calculates area of a circle using radius.
+<script>
+  function areaOfCircle(r) {
+    return 3.14 * r * r;
+  }
+  console.log(areaOfCircle(5)); // Output: 78.5
+</script>
+--------------------------------------------------------------------------------------------------
+// Arrow Function → A shorter way to write a function using
+"=>" instead of "function"; it has simpler syntax.
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>     
+// Arrow function
+    const addarrow = (a, b) => a + b;
+      console.log(addarrow(5, 3)); // 8
+    </script>
+</body>
+</html>
+-------------------------------------------------------------------------------------------------
+
+EXample
+1. //Arrow function to return square of a number.
+<script>
+  const Square = num => num * num;
+ console.log("Square is:", Square(9));// 81
+</script>
+
+2. Arrow function to return larger of two numbers.
+<script>
+  const max = (x, y) => (x > y ? x : y);
+  console.log(max(10, 4)); // 10
+</script>
+---------------------------------------------------------------------------------------------------
+// Named Function Expression → A function expression that has its own name, 
+useful for calling itself or debugging. 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+  // Named function expression
+     const multiply = function multiplyNumbers(a, b) {
+      return a * b;
+    };
+console.log(multiply(3, 4)); // 12
+     
+     </script>
+</body>
+</html>
+--------------------------------------------------------------------------------------------------
+
+EXample
+1. //Named function expression to calculate factorial of a number.
+<script>
+  const factorial = function findFactorial(n) {
+    return n === 0 ? 1 : n * findFactorial(n - 1);
+  };
+  console.log(factorial(5)); // 120
+</script>
+
+2. //Named function expression to check if a number is even.
+<script>
+  const isEven = function checkEven(num) {
+    return num % 2 === 0;
+  };
+  console.log(isEven(8)); // true
+</script>
+-------------------------------------------------------------------------------------------------
+// Anonymous Function Expression → A function without a name, 
+often used as a value or passed to other functions. 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+  //Anonymous function
+    const Greet = function() {
+     return "Hiii Everyone!";
+     };
+
+     console.log(Greet()); // "Hiii Everyone! !"
+
+     </script>
+</body>
+</html>
+---------------------------------------------------------------------------------------------------
+
+EXample
+1. //Anonymous function to add two numbers.
+<script>
+  const ADD = function(a, b) {
+    return a + b;
+  };
+  console.log(ADD(100, 15)); // 115
+</script>
+
+2. //Anonymous function to double the given number.
+<script>
+  const double = function(x) {
+    return x * 2;
+  };
+  console.log(double(25)); // 50
+</script>
+--------------------------------------------------------------------------------------------------
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

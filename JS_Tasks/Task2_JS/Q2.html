@@ -1,0 +1,23 @@
+//Write a program to reverse an array without using .reverse()
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Reverse Array</title>
+</head>
+<body>
+  <h2>Reverse Array</h2>
+  <p id="reversed"></p>
+
+  <script>
+    const numbers = [1, 2, 3, 4, 5];
+    let reversed = [];
+
+    for (let num of numbers) {
+      reversed.unshift(num);  // put each number at start
+    }
+
+    document.getElementById("reversed").innerHTML = "Reversed Array: " + reversed;
+  </script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+//4 Remove Duplicates from an Array
+
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Remove Duplicates from Array</h2>
+<p>unique numbers: <span id="demo"></span></p>
+
+<script>
+    const numbers = [1, 2, 2, 3, 4, 4, 5];
+    
+    const uniqueNumbers = [...new Set(numbers)]
+    document.getElementById("demo").innerHTML = uniqueNumbers;
+</script>
+
+</body>
+</html>

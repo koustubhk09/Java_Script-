@@ -1,0 +1,104 @@
+//JavaScript Array indexOf()
+<h1>JavaScript Arrays</h1>
+<h2>The indexOf() Method</h2>
+
+<p id="1"></p>
+
+<script>
+const fruits = ["Apple", "Orange", "Apple", "Mango"];
+let position = fruits.indexOf("Apple") + 1;
+
+document.getElementById("1").innerHTML = "Apple is found in position " + position;
+</script>
+--------------------------------------------------------------------------------------------------
+
+//JavaScript Array lastIndexOf()
+<h1>JavaScript Arrays</h1>
+<h2>The lastIndexOf() Method</h2>
+
+<p id="2"></p>
+
+<script>
+const Fruits = ["Apple", "Orange", "Apple", "Mango"];
+let Position = Fruits.lastIndexOf("Apple") + 1;
+
+document.getElementById("2").innerHTML = "Apple is found in position " + Position;
+</script>
+--------------------------------------------------------------------------------------------------
+
+//JavaScript Array includes()
+<h1>JavaScript Arrays</h1>
+<h2>The includes() Method</h2>
+
+<p>Check if the fruit array contains "Mango":</p>
+
+<p id="3"></p>
+
+<script>
+const FRuits = ["Banana", "Orange", "Apple", "Mango"];
+document.getElementById("3").innerHTML = FRuits.includes("Mango");
+</script>
+--------------------------------------------------------------------------------------------------
+
+//JavaScript Array find()
+<h1>JavaScript Arrays</h1>
+<h2>The find() Method</h2>
+
+<p id="4"></p>
+
+<script>
+const numbers = [4, 9, 16, 25, 29];
+let first = numbers.find(myFunction);
+
+document.getElementById("4").innerHTML = "First number over 18 is " + first;
+
+function myFunction(value, index, array) {
+  return value > 18;
+}
+</script>
+------------------------------------------------------------------------------------------------
+
+//JavaScript Array findIndex()
+<h1>JavaScript Arrays</h1>
+<h2>The findIndex() Method</h2>
+
+<p id="5"></p>
+
+<script>
+const number = [4, 9, 16, 25, 36];
+
+document.getElementById("5").innerHTML = "First number over 18 has index " + number.findIndex(myFunction);
+
+function myFunction(value, index, array) {
+  return value > 18;
+}
+</script>
+-------------------------------------------------------------------------------------------------
+
+//JavaScript Array findLast() Method
+<h1>JavaScript Arrays</h1>
+<h2>The findLast() Method</h2>
+
+<p id="6"></p>
+
+<script>
+const temp = [27, 28, 30, 40, 42, 35, 30];
+let high = temp.findLast(x => x > 40);
+
+document.getElementById("6").innerHTML = "The last temperature over 40 was " + high;
+</script>
+------------------------------------------------------------------------------------------------
+
+//JavaScript Array findLastIndex() Method
+<h1>JavaScript Arrays</h1>
+<h2>The findLastIndex() Method</h2>
+
+<p id="7"></p>
+
+<script>
+const Temp = [27, 28, 30, 40, 42, 35, 30];
+let pos = Temp.findLastIndex(x => x > 40);
+
+document.getElementById("7").innerHTML = "The last temperature over 40 was in position " + pos;
+</script>
+-------------------------------------------------------------------------------------------------

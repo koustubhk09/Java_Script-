@@ -1,0 +1,24 @@
+// Find the First Number Greater Than a Certain Value.
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Find Greater Number</title>
+</head>
+<body>
+  <h2>First Number Greater Than Value</h2>
+  <p id="greater"></p>
+
+  <script>
+    const numbers = [10, 20, 35, 50, 70, 90];
+    let value = 40;
+
+    // Using the array method .find()
+    let greater = numbers.find(num => num > value);
+
+    document.getElementById("greater").innerHTML =
+      "First number greater than " + value + " is: " + greater;
+  </script>
+</body>
+</html>
+
